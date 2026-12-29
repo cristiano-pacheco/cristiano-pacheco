@@ -6,7 +6,7 @@ I like architecture decisions and the details behind them, such as how services 
 
 ## What I'm working on
 
-[Cropt](https://github.com/cristiano-pacheco/cropt) is a free and open source Mac app that takes screenshots and annotates them. I wrote it in Swift, and it has no network access.
+[Cropt](https://github.com/cristiano-pacheco/cropt) is a free and open source Mac app that takes screenshots and annotates them.
 
 [ai-tools](https://github.com/cristiano-pacheco/ai-tools) has the skills, conventions and tools I use with coding agents. I work with agents every day to plan, write, test and review code. The repository includes Go architecture guides and workflows that check changes against project standards and specifications.
 
